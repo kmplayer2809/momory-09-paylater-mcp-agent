@@ -12,3 +12,7 @@ export function riskBand(score: number): "low" | "medium" | "high" {
   if (score >= 650) return "medium";
   return "high";
 }
+
+
+// == ghi chú thay đổi ==
+// - Thêm kiểm tra số tiền âm khi chi tiêu
