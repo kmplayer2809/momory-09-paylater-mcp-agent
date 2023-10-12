@@ -17,3 +17,4 @@ export function riskBand(score: number): "low" | "medium" | "high" {
 // == ghi chú thay đổi ==
 // - Thêm kiểm tra số tiền âm khi chi tiêu
 // - Cộng điểm cho khách eKYC đầy đủ
+// - Thêm kiểm tra số tiền âm khi chi tiêu
