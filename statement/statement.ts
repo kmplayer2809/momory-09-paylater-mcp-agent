@@ -29,3 +29,7 @@ export function buildStatement(line: CreditLine, period: string, items: Statemen
     lines: items,
   };
 }
+
+
+// == ghi chú thay đổi ==
+// - Thêm mô tả cho từng dòng sao kê
