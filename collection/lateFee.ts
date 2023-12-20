@@ -11,3 +11,4 @@ export function lateFee(overdueDays: number, outstandingVnd: number): number {
 
 // == ghi chú thay đổi ==
 // - Miễn phí trễ hạn 3 ngày đầu
+// - Không nhắc khi dư nợ bằng 0
