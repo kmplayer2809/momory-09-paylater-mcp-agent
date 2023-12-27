@@ -19,3 +19,4 @@ export function riskBand(score: number): "low" | "medium" | "high" {
 // - Cộng điểm cho khách eKYC đầy đủ
 // - Thêm kiểm tra số tiền âm khi chi tiêu
 // - Cộng điểm cho khách eKYC đầy đủ
+// - Chặn điểm trong khoảng 300–850
