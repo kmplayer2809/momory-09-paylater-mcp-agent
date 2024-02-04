@@ -10,3 +10,4 @@ export function dueDateFor(period: string): Date {
 
 // == ghi chú thay đổi ==
 // - Đổi kỳ sao kê sang dạng YYYY-MM
+// - Ghi chú cách tính ngày đến hạn
