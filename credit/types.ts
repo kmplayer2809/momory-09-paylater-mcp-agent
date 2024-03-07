@@ -21,3 +21,4 @@ export type Decision =
 
 // == ghi chú thay đổi ==
 // - Cộng điểm cho khách eKYC đầy đủ
+// - Ghi lý do từ chối cấp hạn mức
