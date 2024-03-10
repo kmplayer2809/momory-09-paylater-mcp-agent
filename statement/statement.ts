@@ -35,3 +35,4 @@ export function buildStatement(line: CreditLine, period: string, items: Statemen
 // - Thêm mô tả cho từng dòng sao kê
 // - Ghi chú cách tính ngày đến hạn
 // - Sao kê gom giao dịch theo kỳ
+// - Thêm mô tả cho từng dòng sao kê
