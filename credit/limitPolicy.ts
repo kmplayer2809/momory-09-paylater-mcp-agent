@@ -28,3 +28,4 @@ export function canSpend(line: CreditLine, amountVnd: number): boolean {
 // - Tách kiểu dữ liệu dùng chung
 // - Ghi lý do từ chối cấp hạn mức
 // - Tách kiểu dữ liệu dùng chung
+// - Thêm phân nhóm rủi ro theo điểm
