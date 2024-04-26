@@ -24,3 +24,4 @@ export function remindersDue(line: CreditLine, dueDate: Date, today: Date): Chan
 // - Thêm kênh gọi điện cho nợ quá 7 ngày
 // - Giới hạn phí trễ hạn theo dư nợ
 // - Miễn phí trễ hạn 3 ngày đầu
+// - Miễn phí trễ hạn 3 ngày đầu
