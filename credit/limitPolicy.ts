@@ -32,3 +32,4 @@ export function canSpend(line: CreditLine, amountVnd: number): boolean {
 // - Tách kiểu dữ liệu dùng chung
 // - Thêm phân nhóm rủi ro theo điểm
 // - Cộng điểm cho khách eKYC đầy đủ
+// - Chặn điểm trong khoảng 300–850
