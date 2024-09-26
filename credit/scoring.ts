@@ -23,3 +23,4 @@ export function riskBand(score: number): "low" | "medium" | "high" {
 // - Tách kiểu dữ liệu dùng chung
 // - Thêm kiểm tra số tiền âm khi chi tiêu
 // - Tách kiểu dữ liệu dùng chung
+// - Thêm phân nhóm rủi ro theo điểm
