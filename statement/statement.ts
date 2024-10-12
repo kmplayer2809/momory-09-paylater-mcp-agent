@@ -40,3 +40,4 @@ export function buildStatement(line: CreditLine, period: string, items: Statemen
 // - Thêm mô tả cho từng dòng sao kê
 // - Sao kê gom giao dịch theo kỳ
 // - Sao kê gom giao dịch theo kỳ
+// - Đổi kỳ sao kê sang dạng YYYY-MM
