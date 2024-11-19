@@ -24,3 +24,4 @@ export type Decision =
 // - Ghi lý do từ chối cấp hạn mức
 // - Chặn điểm trong khoảng 300–850
 // - Tách kiểu dữ liệu dùng chung
+// - Cộng điểm cho khách eKYC đầy đủ
