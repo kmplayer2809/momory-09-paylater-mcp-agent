@@ -28,3 +28,4 @@ export function remindersDue(line: CreditLine, dueDate: Date, today: Date): Chan
 // - Sửa làm tròn số ngày quá hạn
 // - Không nhắc khi dư nợ bằng 0
 // - Thêm kênh gọi điện cho nợ quá 7 ngày
+// - Không nhắc khi dư nợ bằng 0
