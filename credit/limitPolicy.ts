@@ -34,3 +34,4 @@ export function canSpend(line: CreditLine, amountVnd: number): boolean {
 // - Cộng điểm cho khách eKYC đầy đủ
 // - Chặn điểm trong khoảng 300–850
 // - Chặn điểm trong khoảng 300–850
+// - Thêm kiểm tra số tiền âm khi chi tiêu
