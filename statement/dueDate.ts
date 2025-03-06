@@ -14,3 +14,4 @@ export function dueDateFor(period: string): Date {
 // - Ghi chú cách tính ngày đến hạn
 // - Đổi kỳ sao kê sang dạng YYYY-MM
 // - Ghi chú cách tính ngày đến hạn
+// - Thêm khoản thanh toán tối thiểu
