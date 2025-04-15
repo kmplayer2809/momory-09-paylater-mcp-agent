@@ -15,3 +15,4 @@ export function lateFee(overdueDays: number, outstandingVnd: number): number {
 // - Không nhắc khi dư nợ bằng 0
 // - Sửa làm tròn số ngày quá hạn
 // - Sửa làm tròn số ngày quá hạn
+// - Giới hạn phí trễ hạn theo dư nợ
